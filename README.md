@@ -1,8 +1,8 @@
 
-<h1 align="center">Diogo Müller</h1>
+<h1 align="center">Diogo Muller</h1>
 
 <p align="center">
-  Software Engineering | Backend Development
+  Software Engineering | Backend Development | Cybersecurity
 </p>
 
 ---
